@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crawl Training Websites"
+  short_description: "Find and extract provider training catalogs"
+  default_prompt: "Use $crawl-training-websites to crawl Red Hat training pages and return the available trainings."
